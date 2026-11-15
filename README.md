@@ -52,33 +52,11 @@ Learn → Build → Test → Break → Improve
 </tr>
 </table>
 
-## 01 / TECHNICAL ARSENAL
+## 01 / LANGUAGE PROFICIENCY
 
 ### Programming Languages
 
 `JavaScript` `TypeScript` `Python` `C` `C++` `Java` `HTML` `CSS`
-
-### Development Stack
-
-| Category        | Technologies           |
-| :-------------- | :--------------------- |
-| Frontend        | React, Vite            |
-| Backend         | Node.js, FastAPI       |
-| Database        | MongoDB                |
-| API Testing     | Postman                |
-| Version Control | Git, GitHub, GitKraken |
-
-### Development Environment
-
-| Category            | Tools                           |
-| :------------------ | :------------------------------ |
-| Code Editors & IDEs | VS Code, PyCharm, IntelliJ IDEA |
-| Design              | Figma, Inkscape                 |
-| Electronics         | Arduino IDE                     |
-| Visualization       | Processing, Serial Studio       |
-| AI Tools            | Claude, Github Copilot          |
-
-## 02 / LANGUAGE PROFICIENCY
 
 | Language   | Proficiency        | Current Focus                                       |
 | :--------- | :----------------- | :-------------------------------------------------- |
@@ -91,7 +69,7 @@ Learn → Build → Test → Break → Improve
 | HTML       | Advanced           | Tables, Page Structure & Unique Designs             |
 | CSS        | Basic–Intermediate | Flexbox, Grid, Responsive Design & Styling          |
 
-## 03 / CURRENT EXPERIMENTS
+## 02 / CURRENT EXPERIMENTS
 
 <table>
 <tr>
@@ -144,7 +122,7 @@ Software-Hardware Integration
 </tr>
 </table>
 
-## 04 / SELECTED WORK
+## 03 / SELECTED WORK
 
 ### Quick Switch
 
@@ -157,11 +135,9 @@ A fast, lightweight AI chatbot with minimal overhead. Powered by Groq and built 
 - [Quick Switch Website](https://abhisheksahanibuilds.github.io/Quick-Switch)
 - [Quick Switch Documentation](https://abhisheksahanibuilds.github.io/Doc-Stack/projects/Quick-Switch/)
 
-## 05 / CONNECT
+## 04 / CONNECT
 
 <div align="center">
-
-**GITHUB:** [AbhishekSahaniBuilds](https://github.com/abhisheksahanibuilds)
 
 **EMAIL:** [abhisheksahanibuilds@gmail.com](mailto:abhisheksahanibuilds@gmail.com)
 
