@@ -1,155 +1,158 @@
-<div align="center">
+ <div align="center">
 
 # ABHISHEK SAHANI
 
-### WEB-DEV · AI/ML · TECHNOLOGY
+### SOFTWARE DEVELOPMENT · AI/ML · WEB DEVELOPMENT
 
 **Building powerful things. Keeping them simple.**
 
-Self-taught Developer | Full-Stack Development | AI/ML Explorer
+Self-taught Developer · Full-Stack Development · AI/ML Explorer
 
-[Explore My Portfolio](https://abhisheksahanibuilds.github.io)
+[**Explore My Portfolio**](https://abhisheksahanibuilds.github.io)
 
 </div>
 
 ---
 
-<table>
-<tr>
-<td width="55%" valign="top">
+## THE DEVELOPER
 
-### THE DEVELOPER
+**Self-taught. Curious. Always building.**
 
-**Self-taught. Curious. Always experimenting.**
+I'm a developer interested in understanding how technology works and turning ideas into practical software.
 
-I work across different areas of technology, combining software development with AI, automation, and electronics.
+I work across software development, artificial intelligence, automation, and hardware experimentation. My approach is simple: learn by building, experiment with ideas, and improve through iteration.
 
-**Engineering principles**
+### Engineering Principles
 
-- Performance over unnecessary features.
-- Simplicity without sacrificing capability.
-- Practical engineering over hype.
-- User experience as part of engineering.
-
-</td>
-<td width="45%" valign="top">
+- **Performance over unnecessary complexity.**
+- **Simplicity without sacrificing capability.**
+- **Practical engineering over hype.**
+- **User experience is part of engineering.**
 
 ### CURRENT STATUS
 
-| Area            | Status            |
-| :-------------- | :---------------- |
-| Web Development | Building/Learning |
-| AI / LLMs       | Learning          |
-| Neural Networks | Learning          |
-| Automation      | Experimenting     |
-| Electronics     | Building          |
+| Area            | Focus                                |
+| :-------------- | :----------------------------------- |
+| Web Development | Building and improving projects      |
+| AI / LLMs       | Exploring AI integration in projects |
+| Neural Networks | Learning and experimenting           |
+| Automation      | Developing practical workflows       |
+| Electronics     | Exploring hardware integration       |
 
-**Mindset**
+**My approach:** Learn → Build → Test → Break → Improve.
 
-Learn → Build → Test → Break → Improve
+---
 
-</td>
-</tr>
-</table>
-
-## 01 / LANGUAGE PROFICIENCY
+## 01 / TECHNICAL SKILLS
 
 ### Programming Languages
 
-`JavaScript` `TypeScript` `Python` `C` `C++` `Java` `HTML` `CSS`
+`Python` `JavaScript` `TypeScript` `C` `C++` `Java` `HTML` `CSS`
 
-| Language   | Proficiency        | Current Focus                                       |
-| :--------- | :----------------- | :-------------------------------------------------- |
-| Python     | Advanced           | Automation, Data Analysis, PyTorch                  |
-| JavaScript | Intermediate       | JSX, React & Libraries                              |
-| C          | Beginner           | Pointers, Memory Management & Low-Level Programming |
-| C++        | Intermediate       | Arduino Development & OOP                           |
-| TypeScript | Beginner           | Type Systems, Interfaces & React Integration        |
-| Java       | Intermediate       | OOP, Core Concepts & Application Development        |
-| HTML       | Advanced           | Tables, Page Structure & Unique Designs             |
-| CSS        | Basic–Intermediate | Flexbox, Grid, Responsive Design & Styling          |
+| Language   | Proficiency        | Areas of Focus                                        |
+| :--------- | :----------------- | :---------------------------------------------------- |
+| Python     | Advanced           | Automation, data analysis, AI/ML                      |
+| JavaScript | Intermediate       | React, JSX, frontend development                      |
+| C++        | Intermediate       | OOP, Arduino development                              |
+| TypeScript | Beginner           | Type systems, interfaces, type-safe React development |
+| Java       | Intermediate       | OOP, core concepts, application development           |
+| C          | Beginner           | Pointers, memory management, low-level programming    |
+| HTML       | Intermediate       | Semantic markup, document structure                   |
+| CSS        | Basic–Intermediate | Flexbox, Grid, responsive design                      |
 
-## 02 / CURRENT EXPERIMENTS
+### Technologies & Frameworks
 
-<table>
-<tr>
-<td width="35%" valign="top">
+- **Frontend:** React, Vite, HTML, CSS, JavaScript
+- **Backend:** Python, FastAPI
+- **Databases:** MongoDB
+- **AI Integration:** Groq, Google Gemini
+- **Hardware:** Arduino, C++
 
-**ARTIFICIAL INTELLIGENCE**
+---
 
-</td>
-<td valign="top">
+## 02 / AREAS OF EXPLORATION
 
-LLMs · Neural Networks · AI Automation · PyTorch
+| Domain                  | Current Interests                              |
+| :---------------------- | :--------------------------------------------- |
+| Artificial Intelligence | LLMs, neural networks, AI integration, PyTorch |
+| Software Engineering    | TypeScript, C, Java, React, FastAPI            |
+| Automation              | Python, AI-assisted workflows                  |
+| Hardware & Electronics  | Software-hardware integration                  |
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+I'm particularly interested in how different technologies can work together to create useful systems.
 
-**SOFTWARE ENGINEERING**
+**Current Focus:** AI integration, understanding neural network architectures, and experimenting with building AI models from scratch.
 
-</td>
-<td valign="top">
+---
 
-Advanced TypeScript · C · Java · React · FastAPI
+## 03 / SELECTED PROJECTS
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+### NOVA Ecosystem
 
-**AUTOMATION**
+**Neural Omni Vector Assistant**
 
-</td>
-<td valign="top">
+An AI-powered ecosystem designed to connect digital tools, services, and workflows through unified intelligence.
 
-Python · AI-Assisted Workflows
+NOVA is built around the idea of a personal AI assistant that can evolve beyond conversations into an assistant capable of interacting with digital tools, services, and workflows.
 
-</td>
-</tr>
-<tr>
-<td valign="top">
+**Available Products:**
 
-**ELECTRONICS**
+- **NOVA Server** — Core intelligence and processing layer.
+- **NOVA Web** — Web-based interface and user experience.
 
-</td>
-<td valign="top">
+**Technology:** React · Vite · FastAPI · MongoDB · Groq · Google Gemini
 
-Software-Hardware Integration
+**Languages:** Python · JavaScript
 
-</td>
-</tr>
-</table>
+- [Repository](https://github.com/AbhishekSahaniBuilds/NOVA)
+- [NOVA Web](https://nova-web-e8v0.onrender.com/)
+- [License](https://github.com/AbhishekSahaniBuilds/NOVA/blob/main/LICENSE)
 
-## 03 / SELECTED WORK
+---
 
 ### Quick Switch
 
-A fast, lightweight AI chatbot with minimal overhead. Powered by Groq and built with a modern, efficient stack.
+A fast, lightweight AI chatbot designed with minimal overhead and a straightforward user experience.
 
-**Stack:** React · FastAPI · Groq
-**LANGUAGE:** Python · JavaScript
+Built to provide an accessible conversational AI experience using modern web technologies and LLM integration.
 
-- [Quick Switch on Github](https://github.com/AbhishekSahaniBuilds/Quick-Switch)
-- [Quick Switch Website](https://abhisheksahanibuilds.github.io/Quick-Switch)
-- [Quick Switch Documentation](https://abhisheksahanibuilds.github.io/Doc-Stack/projects/Quick-Switch/)
+**Technology:** React · FastAPI · Groq
+
+**Languages:** Python · JavaScript
+
+- [Repository](https://github.com/AbhishekSahaniBuilds/Quick-Switch)
+- [Live Website](https://abhisheksahanibuilds.github.io/Quick-Switch)
+- [Documentation](https://abhisheksahanibuilds.github.io/Doc-Stack/projects/Quick-Switch/)
+
+---
 
 ## 04 / CONNECT
 
 <div align="center">
 
-**EMAIL:** [abhisheksahanibuilds@gmail.com](mailto:abhisheksahanibuilds@gmail.com)
+**Have an idea, question, or interesting project to discuss?**
 
-**Want to know more about me?** [Explore My Portfolio](https://abhisheksahanibuilds.github.io)
+I'm open to constructive conversations, technical discussions, and sharing ideas.
+
+**Email**
+
+[abhisheksahanibuilds@gmail.com](mailto:abhisheksahanibuilds@gmail.com)
+
+**Portfolio**
+
+[abhisheksahanibuilds.github.io](https://abhisheksahanibuilds.github.io)
 
 </div>
 
-**Public Contact Guidelines:** Please keep all communication respectful, constructive, and relevant. Spam, unsolicited promotions, abusive language, and excessive use of slang are discouraged. Maintain a clear and professional tone when reaching out.
+### Public Contact Guidelines
 
-No question is considered too simple, silly, or unusual as long as it comes from genuine curiosity or a sincere desire to learn. Feel free to ask questions, share ideas, or discuss even the most basic concepts—genuine curiosity is always welcome.
+Please keep communication respectful, constructive, and relevant. Spam, unsolicited promotions, and abusive communication are discouraged.
+
+No genuine question is too simple or unusual. Curiosity is always welcome, whether you're discussing advanced engineering concepts or learning the basics.
 
 ---
+
+<div align="center">
 
 ### THE NEXT IDEA STARTS WITH A QUESTION.
 
@@ -159,4 +162,6 @@ I don't just want to use technology. I want to understand it, experiment with it
 
 ### READ. LEARN. BUILD. TEST. BREAK. LEARN. REPEAT.
 
-**NEVER STOP BUILDING.**
+# NEVER STOP BUILDING.
+
+</div>
